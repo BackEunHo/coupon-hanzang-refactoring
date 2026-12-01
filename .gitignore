@@ -1,1 +1,6 @@
-/docs
+/docs/
+!/docs/work-logs/
+/.worktrees/
+node_modules/
+dist/
+AGENTS.md
